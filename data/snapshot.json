@@ -1,0 +1,27 @@
+{
+  "url": "https://docs.python.org/3.12/archives/python-3.12-docs-html.zip",
+  "version": "3.12.16",
+  "sha256": "06b802596c9ec58e51ab9040f4e905949466808981ce2684d43a0ccb1714985f",
+  "downloaded": "2026-12-23",
+  "pages": [
+    "asyncio",
+    "asyncio-task",
+    "asyncio-eventloop",
+    "asyncio-queue",
+    "asyncio-exceptions",
+    "asyncio-runner",
+    "asyncio-stream",
+    "asyncio-sync",
+    "asyncio-subprocess",
+    "asyncio-future",
+    "pathlib",
+    "subprocess",
+    "logging",
+    "logging.handlers",
+    "logging.config",
+    "argparse",
+    "concurrent.futures",
+    "contextlib"
+  ],
+  "count": 955
+}

@@ -1,0 +1,5 @@
+﻿*.jsonl text eol=lf
+*.tsv text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.pdf binary

@@ -1,0 +1,43 @@
+{
+  "config": {
+    "models": {
+      "e5": {
+        "id": "intfloat/multilingual-e5-small",
+        "sha": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+      },
+      "ce": {
+        "id": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+        "sha": "1427fd652930e4ba29e8149678df786c240d8825"
+      }
+    },
+    "corpus": "b01d998474a63b003deec626aabcd57146e27190bfc49e3f8bb5201ea3237417",
+    "queries": "c1500163faa57482202c6159e369ac762c41914066c4acb262c48c3e3d676a54",
+    "bm25": [
+      1.5,
+      0.75
+    ],
+    "depth": 50,
+    "k": 60,
+    "rerank": 20,
+    "max_tokens": 256,
+    "batch": 8,
+    "threads": 5,
+    "device": "CPU"
+  },
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "1.26.4",
+    "onnxruntime": "1.20.1",
+    "tokenizers": "0.21.0",
+    "beautifulsoup4": "4.12.3",
+    "lxml": "5.3.0"
+  },
+  "n": 40,
+  "seconds": {
+    "bm25_build": 0.05619249999290332,
+    "bm25": 0.02823360008187592,
+    "dense": 0.325062999909278,
+    "rerank": 38.357305200072005
+  },
+  "truncated_pairs": 283
+}

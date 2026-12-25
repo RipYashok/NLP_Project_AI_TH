@@ -1,0 +1,360 @@
+{
+  "weight": 0.25,
+  "configuration": {
+    "models": {
+      "e5": {
+        "id": "intfloat/multilingual-e5-small",
+        "sha": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+      },
+      "ce": {
+        "id": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+        "sha": "1427fd652930e4ba29e8149678df786c240d8825"
+      }
+    },
+    "corpus": "b01d998474a63b003deec626aabcd57146e27190bfc49e3f8bb5201ea3237417",
+    "queries": "c1500163faa57482202c6159e369ac762c41914066c4acb262c48c3e3d676a54",
+    "bm25": [
+      1.5,
+      0.75
+    ],
+    "depth": 50,
+    "k": 60,
+    "rerank": 20,
+    "max_tokens": 256,
+    "batch": 8,
+    "threads": 5,
+    "device": "CPU"
+  },
+  "dev_labels": [
+    {
+      "query_id": "dev01",
+      "doc_id": "library/asyncio-task.html#asyncio.to_thread::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev01",
+      "doc_id": "library/asyncio-task.html#asyncio.to_thread::2",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev01",
+      "doc_id": "library/asyncio-eventloop.html#asyncio.loop.run_in_executor::2",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev02",
+      "doc_id": "library/asyncio-task.html#asyncio.wait_for::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev02",
+      "doc_id": "library/asyncio-task.html#asyncio.wait_for::2",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev03",
+      "doc_id": "library/subprocess.html#subprocess.run::2",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev03",
+      "doc_id": "library/subprocess.html#subprocess.CalledProcessError::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev04",
+      "doc_id": "library/pathlib.html#pathlib.Path.mkdir::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev04",
+      "doc_id": "library/pathlib.html#pathlib.PurePath.parent::1",
+      "relevance": "0"
+    },
+    {
+      "query_id": "dev05",
+      "doc_id": "library/logging.handlers.html#logging.handlers.RotatingFileHandler::2",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev05",
+      "doc_id": "library/logging.handlers.html#logging.handlers.RotatingFileHandler::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev06",
+      "doc_id": "library/contextlib.html#contextlib.ExitStack::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev07",
+      "doc_id": "library/concurrent.futures.html#concurrent.futures.as_completed::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev08",
+      "doc_id": "library/argparse.html#argparse.ArgumentParser.add_argument::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev08",
+      "doc_id": "library/argparse.html#choices::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev09",
+      "doc_id": "library/pathlib.html#pathlib.Path.read_text::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev09",
+      "doc_id": "library/pathlib.html#pathlib.Path.write_text::1",
+      "relevance": "0"
+    },
+    {
+      "query_id": "dev10",
+      "doc_id": "library/asyncio-task.html#asyncio.gather::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev11",
+      "doc_id": "library/subprocess.html#subprocess.run::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev12",
+      "doc_id": "library/logging.html#logging.getLogger::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev12",
+      "doc_id": "library/logging.html#logger-objects::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev13",
+      "doc_id": "library/asyncio-queue.html#asyncio.Queue.get_nowait::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev13",
+      "doc_id": "library/asyncio-queue.html#asyncio.QueueEmpty::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev13",
+      "doc_id": "library/asyncio-queue.html#asyncio.QueueFull::1",
+      "relevance": "0"
+    },
+    {
+      "query_id": "dev14",
+      "doc_id": "library/pathlib.html#pathlib.Path.unlink::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev14",
+      "doc_id": "library/contextlib.html#contextlib.suppress::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev15",
+      "doc_id": "library/subprocess.html#subprocess.TimeoutExpired.output::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev15",
+      "doc_id": "library/subprocess.html#subprocess.TimeoutExpired.stderr::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev15",
+      "doc_id": "library/subprocess.html#subprocess.TimeoutExpired.stdout::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev16",
+      "doc_id": "library/concurrent.futures.html#concurrent.futures.Future.result::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev17",
+      "doc_id": "library/asyncio-exceptions.html#asyncio.IncompleteReadError.partial::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev17",
+      "doc_id": "library/asyncio-exceptions.html#asyncio.IncompleteReadError::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev17",
+      "doc_id": "library/asyncio-stream.html#asyncio.StreamReader.readexactly::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev18",
+      "doc_id": "library/asyncio-sync.html#asyncio.Semaphore::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev19",
+      "doc_id": "library/logging.html#logging.Logger.setLevel::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev19",
+      "doc_id": "library/logging.html#logging.Handler.setLevel::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev20",
+      "doc_id": "library/contextlib.html#contextlib.contextmanager::2",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev20",
+      "doc_id": "library/contextlib.html#contextlib.contextmanager::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev21",
+      "doc_id": "library/concurrent.futures.html#concurrent.futures.Executor.shutdown::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev22",
+      "doc_id": "library/pathlib.html#pathlib.PurePath.suffixes::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev22",
+      "doc_id": "library/pathlib.html#pathlib.PurePath.suffix::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev23",
+      "doc_id": "library/asyncio-queue.html#asyncio.Queue.put_nowait::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev23",
+      "doc_id": "library/asyncio-queue.html#asyncio.QueueFull::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev24",
+      "doc_id": "library/argparse.html#argparse.ArgumentParser.print_help::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev25",
+      "doc_id": "library/pathlib.html#pathlib.Path.iterdir::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev26",
+      "doc_id": "library/pathlib.html#pathlib.Path.touch::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev27",
+      "doc_id": "library/contextlib.html#contextlib.closing::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev28",
+      "doc_id": "library/logging.html#logging.shutdown::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev29",
+      "doc_id": "library/asyncio-task.html#asyncio.current_task::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev30",
+      "doc_id": "library/argparse.html#argparse.ArgumentParser.format_help::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev31",
+      "doc_id": "library/logging.html#logging.Logger.isEnabledFor::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev32",
+      "doc_id": "library/asyncio-queue.html#asyncio.Queue::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev32",
+      "doc_id": "library/asyncio-queue.html#asyncio.Queue.qsize::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev33",
+      "doc_id": "library/concurrent.futures.html#concurrent.futures.Future.add_done_callback::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev34",
+      "doc_id": "library/subprocess.html#subprocess.Popen.poll::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev34",
+      "doc_id": "library/subprocess.html#subprocess.Popen.returncode::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev35",
+      "doc_id": "library/pathlib.html#pathlib.Path.is_symlink::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev36",
+      "doc_id": "library/asyncio-stream.html#asyncio.StreamWriter.wait_closed::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev36",
+      "doc_id": "library/asyncio-stream.html#asyncio.StreamWriter.close::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev37",
+      "doc_id": "library/asyncio-stream.html#asyncio.StreamReader.readexactly::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev37",
+      "doc_id": "library/asyncio-exceptions.html#asyncio.IncompleteReadError::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev38",
+      "doc_id": "library/concurrent.futures.html#concurrent.futures.Executor.shutdown::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev39",
+      "doc_id": "library/asyncio-future.html#asyncio.Future.result::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev39",
+      "doc_id": "library/asyncio-exceptions.html#asyncio.InvalidStateError::1",
+      "relevance": "1"
+    },
+    {
+      "query_id": "dev40",
+      "doc_id": "library/pathlib.html#pathlib.Path.rmdir::1",
+      "relevance": "2"
+    },
+    {
+      "query_id": "dev40",
+      "doc_id": "library/pathlib.html#pathlib.Path.unlink::1",
+      "relevance": "0"
+    }
+  ]
+}
